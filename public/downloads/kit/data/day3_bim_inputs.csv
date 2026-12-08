@@ -1,0 +1,12 @@
+parameter,value,unit
+covered_lives,1000000.0,members
+prevalence_hfpef,0.012,share of members
+eligible_share,0.6,share of diagnosed
+drug_cost_cardiovex,6600.0,US$ per patient-year
+drug_cost_soc,4200.0,US$ per patient-year
+cost_hhf,18500.0,US$ per event
+hhf_rate_soc,0.08,events per patient-year
+hhf_rate_cardiovex,0.055,events per patient-year
+share_year1,0.05,of eligible
+share_year2,0.12,of eligible
+share_year3,0.2,of eligible

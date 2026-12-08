@@ -1,0 +1,21 @@
+record_id,reviewer,decision,exclusion_code
+R01,Reviewer 1,Include,
+R02,Reviewer 1,Include,
+R03,Reviewer 1,Exclude,E1
+R04,Reviewer 1,Exclude,E4
+R05,Reviewer 1,Include,
+R06,Reviewer 1,Exclude,E2
+R07,Reviewer 1,Include,
+R08,Reviewer 1,Exclude,E1
+R09,Reviewer 1,Exclude,E4
+R10,Reviewer 1,Exclude,E2
+R01,Reviewer 2,Include,
+R02,Reviewer 2,Exclude,E1
+R03,Reviewer 2,Exclude,E1
+R04,Reviewer 2,Exclude,E4
+R05,Reviewer 2,Exclude,E3
+R06,Reviewer 2,Exclude,E2
+R07,Reviewer 2,Include,
+R08,Reviewer 2,Exclude,E1
+R09,Reviewer 2,Exclude,E4
+R10,Reviewer 2,Exclude,E2

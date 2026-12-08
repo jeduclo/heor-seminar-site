@@ -1,0 +1,8 @@
+metric,ai_extracted_value,source_document
+APEX-HF sample size,"N = 1,200 (600 per arm)",APEX-HF primary
+Primary composite hazard ratio,HR 0.72 (95% CI 0.55-0.94; p = 0.016),APEX-HF primary
+CV death,Statistically significant 14% reduction (p = 0.015),APEX-HF primary
+Lifetime QALYs,5.42 vs 5.10 for standard of care,US Markov model
+Base-case ICER,"$69,375 per QALY",US Markov model
+KCCQ-CSS improvement,+5.5 points vs placebo (below MCID of 10 points),APEX-HF PROs
+US plan eligible patients,"12,000 drug-eligible HFpEF patients per 1M lives",US BIM inputs

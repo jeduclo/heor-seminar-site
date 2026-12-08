@@ -1,0 +1,12 @@
+task,workstream,start_week,end_week,client_gate
+Kickoff and SLR protocol,Systematic literature review,1,3,Protocol sign-off
+Searches,Systematic literature review,4,5,
+"Screening (AI-assisted, dual human)",Systematic literature review,5,9,
+Dossier outline,AMCP dossier,8,8,Outline sign-off
+"Extraction, risk of bias, ITC update, report",Systematic literature review,9,12,SLR report review (weeks 13-14)
+Dossier drafting and budget impact adaptation,AMCP dossier,10,18,
+Abstract drafting,Abstract and poster,14,16,Abstract sign-off (week 17)
+Dossier v1 and client medical-legal review,AMCP dossier,18,20,Medical-legal review
+Poster development and dossier v2,Abstract and poster,20,23,Poster review
+Final files and close-out,Project management,24,24,Final acceptance
+Weekly status calls,Project management,1,24,

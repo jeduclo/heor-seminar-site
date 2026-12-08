@@ -1,0 +1,16 @@
+parameter,value,unit,source
+start_age,72.0,years,APEX-HF mean age
+horizon_cycles,35.0,annual cycles,Lifetime (to age 107)
+discount_rate,0.03,per year,US reference case
+p_cv_death_soc,0.026,annual probability,"APEX-HF placebo arm, about 5.2% over 2 years"
+hr_cv_death_cardiovex,0.86,hazard ratio,APEX-HF point estimate (not statistically significant)
+h_non_cv_death,0.048012,annual hazard,Calibrated to the client model
+hhf_rate_soc,0.08,events per patient-year,BIM inputs
+hhf_rate_cardiovex,0.055,events per patient-year,BIM inputs
+cost_hhf,18500.0,US$ per event,BIM inputs
+drug_cost_soc,4200.0,US$ per year,GDMT regimen
+drug_cost_cardiovex,6600.0,US$ per year,"CardioVex regimen, net price"
+cost_management,4433.87,US$ per year alive,Calibrated to the client model
+utility_hfpef,0.544182,per year alive,"Calibrated; EQ-5D, NYHA II-III"
+utility_gain_cardiovex,0.012994,per year alive,Calibrated; KCCQ mapped to EQ-5D
+disutility_hhf,0.1,QALY per event,Assumption

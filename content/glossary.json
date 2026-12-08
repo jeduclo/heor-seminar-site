@@ -1,0 +1,387 @@
+[
+ {
+  "abbr": "AE",
+  "term": "adverse event",
+  "definition": "An unwanted medical occurrence in a trial participant."
+ },
+ {
+  "abbr": "AI",
+  "term": "artificial intelligence",
+  "definition": "Software that performs tasks such as screening or drafting; here mainly large language models."
+ },
+ {
+  "abbr": "AMCP",
+  "term": "Academy of Managed Care Pharmacy",
+  "definition": "United States body that publishes the AMCP Format for formulary dossiers."
+ },
+ {
+  "abbr": "ARI",
+  "term": "absolute risk increase",
+  "definition": "Risk on treatment minus risk on control, for a harm."
+ },
+ {
+  "abbr": "ARR",
+  "term": "absolute risk reduction",
+  "definition": "Risk on control minus risk on treatment, for a benefit."
+ },
+ {
+  "abbr": "ASMR",
+  "term": "amélioration du service médical rendu (improvement in actual clinical benefit)",
+  "definition": "France's rating (I to V) of added clinical benefit over existing care."
+ },
+ {
+  "abbr": "ATMP",
+  "term": "advanced therapy medicinal product",
+  "definition": "Gene, cell or tissue-engineered medicine."
+ },
+ {
+  "abbr": "BIM",
+  "term": "budget impact model",
+  "definition": "Spreadsheet model of a payer's spending change over 1 to 5 years."
+ },
+ {
+  "abbr": "CDA-AMC",
+  "term": "Canada's Drug Agency (Agence des médicaments du Canada)",
+  "definition": "Canada's health technology assessment body, formerly CADTH."
+ },
+ {
+  "abbr": "CEAC",
+  "term": "cost-effectiveness acceptability curve",
+  "definition": "Probability of being cost-effective at each willingness-to-pay threshold."
+ },
+ {
+  "abbr": "CHEERS",
+  "term": "Consolidated Health Economic Evaluation Reporting Standards",
+  "definition": "Reporting checklist for economic evaluations (2022 version)."
+ },
+ {
+  "abbr": "CI",
+  "term": "confidence interval",
+  "definition": "Range of effects compatible with the data, usually at 95%."
+ },
+ {
+  "abbr": "CSR",
+  "term": "clinical study report",
+  "definition": "The sponsor's full report of a trial's methods and results."
+ },
+ {
+  "abbr": "CSV",
+  "term": "comma-separated values",
+  "definition": "Plain-text table format that Excel, Python and R all read."
+ },
+ {
+  "abbr": "CUA",
+  "term": "cost-utility analysis",
+  "definition": "Economic evaluation reporting cost per quality-adjusted life year."
+ },
+ {
+  "abbr": "CV",
+  "term": "cardiovascular",
+  "definition": "Relating to the heart and blood vessels."
+ },
+ {
+  "abbr": "eGFR",
+  "term": "estimated glomerular filtration rate",
+  "definition": "Measure of kidney function in mL/min/1.73 m²."
+ },
+ {
+  "abbr": "EMA",
+  "term": "European Medicines Agency",
+  "definition": "The European Union's medicines regulator."
+ },
+ {
+  "abbr": "EQ-5D-5L",
+  "term": "EuroQol 5-dimension, 5-level questionnaire",
+  "definition": "Generic health-status questionnaire used to derive utilities."
+ },
+ {
+  "abbr": "ESC",
+  "term": "European Society of Cardiology",
+  "definition": "Runs the ESC Congress each August."
+ },
+ {
+  "abbr": "EU",
+  "term": "European Union",
+  "definition": ""
+ },
+ {
+  "abbr": "FDA",
+  "term": "Food and Drug Administration",
+  "definition": "The United States medicines regulator."
+ },
+ {
+  "abbr": "G-BA",
+  "term": "Federal Joint Committee (Gemeinsamer Bundesausschuss)",
+  "definition": "Germany's body that decides added benefit and coverage."
+ },
+ {
+  "abbr": "GDMT",
+  "term": "guideline-directed medical therapy",
+  "definition": "Background heart-failure drugs recommended by guidelines."
+ },
+ {
+  "abbr": "GPP",
+  "term": "Good Publication Practice",
+  "definition": "Guidelines for company-sponsored publications; current version 2022."
+ },
+ {
+  "abbr": "GVD",
+  "term": "Global Value Dossier",
+  "definition": "A manufacturer's master evidence document for all markets."
+ },
+ {
+  "abbr": "HAS",
+  "term": "Haute Autorité de Santé (French National Authority for Health)",
+  "definition": "France's health technology assessment body."
+ },
+ {
+  "abbr": "HEOR",
+  "term": "health economics and outcomes research",
+  "definition": ""
+ },
+ {
+  "abbr": "HF",
+  "term": "heart failure",
+  "definition": ""
+ },
+ {
+  "abbr": "HFpEF",
+  "term": "heart failure with preserved ejection fraction",
+  "definition": "Heart failure with LVEF of 50% or more."
+ },
+ {
+  "abbr": "HFrEF",
+  "term": "heart failure with reduced ejection fraction",
+  "definition": "Heart failure with LVEF of 40% or less."
+ },
+ {
+  "abbr": "HHF",
+  "term": "hospitalisation for heart failure",
+  "definition": ""
+ },
+ {
+  "abbr": "HR",
+  "term": "hazard ratio",
+  "definition": "Ratio of event rates over time between two arms."
+ },
+ {
+  "abbr": "HTA",
+  "term": "health technology assessment",
+  "definition": "Evaluation of a health technology's value to inform coverage and price."
+ },
+ {
+  "abbr": "HTACG",
+  "term": "HTA Coordination Group",
+  "definition": "Member State group that runs joint work under the EU HTA Regulation."
+ },
+ {
+  "abbr": "HTAR",
+  "term": "HTA Regulation",
+  "definition": "EU Regulation 2021/2282 on health technology assessment."
+ },
+ {
+  "abbr": "ICER",
+  "term": "incremental cost-effectiveness ratio",
+  "definition": "Extra cost per extra quality-adjusted life year. Also the name of a US institute: see the Institute for Clinical and Economic Review."
+ },
+ {
+  "abbr": "ICMJE",
+  "term": "International Committee of Medical Journal Editors",
+  "definition": "Sets the four authorship criteria."
+ },
+ {
+  "abbr": "IQWiG",
+  "term": "Institute for Quality and Efficiency in Health Care (Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen)",
+  "definition": "Germany's assessment institute that advises the G-BA."
+ },
+ {
+  "abbr": "ISPOR",
+  "term": "The Professional Society for Health Economics and Outcomes Research",
+  "definition": "Runs ISPOR Annual (US) and ISPOR Europe."
+ },
+ {
+  "abbr": "ITC",
+  "term": "indirect treatment comparison",
+  "definition": "Comparison of two treatments through a common comparator."
+ },
+ {
+  "abbr": "JCA",
+  "term": "Joint Clinical Assessment",
+  "definition": "EU-level relative clinical effectiveness assessment under the HTAR."
+ },
+ {
+  "abbr": "KCCQ-CSS",
+  "term": "Kansas City Cardiomyopathy Questionnaire Clinical Summary Score",
+  "definition": "Heart-failure symptom and physical-limitation score, 0 to 100."
+ },
+ {
+  "abbr": "KM",
+  "term": "Kaplan-Meier",
+  "definition": "Method to estimate survival or cumulative incidence with censored data."
+ },
+ {
+  "abbr": "LVEF",
+  "term": "left ventricular ejection fraction",
+  "definition": "Share of blood the left ventricle pumps out with each beat."
+ },
+ {
+  "abbr": "LY",
+  "term": "life year",
+  "definition": "One year of life, unadjusted for quality."
+ },
+ {
+  "abbr": "MAIC",
+  "term": "matching-adjusted indirect comparison",
+  "definition": "ITC that reweights individual patient data to match another trial's population."
+ },
+ {
+  "abbr": "MCID",
+  "term": "minimal clinically important difference",
+  "definition": "Smallest change in a score that patients notice as meaningful."
+ },
+ {
+  "abbr": "NICE",
+  "term": "National Institute for Health and Care Excellence",
+  "definition": "England's health technology assessment body."
+ },
+ {
+  "abbr": "NMA",
+  "term": "network meta-analysis",
+  "definition": "Simultaneous comparison of many treatments through a network of trials."
+ },
+ {
+  "abbr": "NMB",
+  "term": "net monetary benefit",
+  "definition": "Incremental QALYs times willingness to pay, minus incremental cost."
+ },
+ {
+  "abbr": "NNH",
+  "term": "number needed to harm",
+  "definition": "1 divided by the absolute risk increase."
+ },
+ {
+  "abbr": "NNT",
+  "term": "number needed to treat",
+  "definition": "1 divided by the absolute risk reduction."
+ },
+ {
+  "abbr": "NYHA",
+  "term": "New York Heart Association",
+  "definition": "Its functional classes I to IV grade heart-failure symptoms."
+ },
+ {
+  "abbr": "PICO",
+  "term": "population, intervention, comparator, outcomes",
+  "definition": "Framework for defining an assessment question."
+ },
+ {
+  "abbr": "PICOS",
+  "term": "population, intervention, comparator, outcomes, study design",
+  "definition": "PICO plus study design; used for review eligibility."
+ },
+ {
+  "abbr": "PIE",
+  "term": "pre-approval information exchange",
+  "definition": "US route for sharing information with payers before approval."
+ },
+ {
+  "abbr": "PMPM",
+  "term": "per member per month",
+  "definition": "Budget impact divided by covered lives times 12."
+ },
+ {
+  "abbr": "PRISMA",
+  "term": "Preferred Reporting Items for Systematic reviews and Meta-Analyses",
+  "definition": "Reporting guideline and flow diagram for reviews (2020 version)."
+ },
+ {
+  "abbr": "PRO",
+  "term": "patient-reported outcome",
+  "definition": "Outcome reported directly by the patient, such as the KCCQ."
+ },
+ {
+  "abbr": "PSA",
+  "term": "probabilistic sensitivity analysis",
+  "definition": "Repeats the model with all inputs drawn from distributions."
+ },
+ {
+  "abbr": "QALY",
+  "term": "quality-adjusted life year",
+  "definition": "A year of life weighted by its quality, from 0 (dead) to 1 (full health)."
+ },
+ {
+  "abbr": "QC",
+  "term": "quality control",
+  "definition": ""
+ },
+ {
+  "abbr": "RCT",
+  "term": "randomised controlled trial",
+  "definition": ""
+ },
+ {
+  "abbr": "REA",
+  "term": "relative effectiveness assessment",
+  "definition": "Assessment of a technology's clinical effects relative to comparators."
+ },
+ {
+  "abbr": "RFP",
+  "term": "request for proposal",
+  "definition": "A client's invitation to bid for a project."
+ },
+ {
+  "abbr": "RoB 2",
+  "term": "Risk of Bias 2 tool",
+  "definition": "Cochrane tool for bias in randomised trials."
+ },
+ {
+  "abbr": "ROBINS-I",
+  "term": "Risk Of Bias In Non-randomised Studies of Interventions",
+  "definition": "Bias tool for non-randomised comparisons."
+ },
+ {
+  "abbr": "SD",
+  "term": "standard deviation",
+  "definition": ""
+ },
+ {
+  "abbr": "SE",
+  "term": "standard error",
+  "definition": ""
+ },
+ {
+  "abbr": "SGLT2",
+  "term": "sodium-glucose cotransporter 2",
+  "definition": "SGLT2 inhibitors include empagliflozin and dapagliflozin."
+ },
+ {
+  "abbr": "SLR",
+  "term": "systematic literature review",
+  "definition": "Protocol-driven, exhaustive, reproducible review."
+ },
+ {
+  "abbr": "SoC",
+  "term": "standard of care",
+  "definition": ""
+ },
+ {
+  "abbr": "STC",
+  "term": "simulated treatment comparison",
+  "definition": "ITC that adjusts with an outcome regression model."
+ },
+ {
+  "abbr": "TLR",
+  "term": "targeted literature review",
+  "definition": "Focused, faster review for internal scoping."
+ },
+ {
+  "abbr": "UK",
+  "term": "United Kingdom",
+  "definition": ""
+ },
+ {
+  "abbr": "US",
+  "term": "United States",
+  "definition": ""
+ }
+]

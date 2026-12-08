@@ -1,0 +1,116 @@
+[
+ {
+  "folder": "code",
+  "file": "lab1_screening.py",
+  "day": 1,
+  "description": "Reviewer agreement, adjudication and the flow diagram."
+ },
+ {
+  "folder": "code",
+  "file": "lab2_trial_statistics.py",
+  "day": 2,
+  "description": "Absolute effects, survival models, Kaplan-Meier curves, symptom scores and indirect comparisons."
+ },
+ {
+  "folder": "code",
+  "file": "lab3_economics.py",
+  "day": 3,
+  "description": "Markov model, sensitivity analyses, simulation output and the 3-year budget model."
+ },
+ {
+  "folder": "code",
+  "file": "lab4_pico_and_gaps.py",
+  "day": 4,
+  "description": "Consolidated assessment scope, outcome gap check, mortality and hypotension tables."
+ },
+ {
+  "folder": "code",
+  "file": "lab5_dissemination.py",
+  "day": 5,
+  "description": "Abstract word count and number check; dissemination timeline."
+ },
+ {
+  "folder": "code",
+  "file": "lab6_proposal_and_ai_qc.py",
+  "day": 5,
+  "description": "Proposal budget, team leverage, Gantt chart and the audit of the drafted table."
+ },
+ {
+  "folder": "code",
+  "file": "make_workbooks.py",
+  "day": 3,
+  "description": "Builds the starter and solution workbooks."
+ },
+ {
+  "folder": "code",
+  "file": "make_templates.py",
+  "day": 5,
+  "description": "Builds the Word and PowerPoint templates."
+ },
+ {
+  "folder": "generator",
+  "file": "make_data.py",
+  "day": 1,
+  "description": "Recreates every dataset from fixed random seeds."
+ },
+ {
+  "folder": "excel",
+  "file": "CardioVex_seminar_workbook_starter.xlsx",
+  "day": 2,
+  "description": "Inputs filled in; yellow cells are yours to complete."
+ },
+ {
+  "folder": "excel",
+  "file": "CardioVex_seminar_workbook_solution.xlsx",
+  "day": 2,
+  "description": "Every formula filled in, for checking your work."
+ },
+ {
+  "folder": "templates",
+  "file": "lab1_gap_memo_template.docx",
+  "day": 1,
+  "description": "Gap memo outline."
+ },
+ {
+  "folder": "templates",
+  "file": "lab3_gvd_section_4_2_template.docx",
+  "day": 3,
+  "description": "Economic value section of the global dossier."
+ },
+ {
+  "folder": "templates",
+  "file": "lab3_amcp_executive_summary_template.docx",
+  "day": 3,
+  "description": "Executive summary of the United States formulary dossier."
+ },
+ {
+  "folder": "templates",
+  "file": "lab4_jca_rea_template.docx",
+  "day": 4,
+  "description": "Effectiveness section of the European joint assessment."
+ },
+ {
+  "folder": "templates",
+  "file": "lab4_objection_handler_template.docx",
+  "day": 4,
+  "description": "Table for answering assessor critiques."
+ },
+ {
+  "folder": "templates",
+  "file": "lab5_poster_wireframe.pptx",
+  "day": 5,
+  "description": "One-slide, three-column poster layout with the Day 3 charts."
+ },
+ {
+  "folder": "templates",
+  "file": "lab6_rfp_pitch_template.pptx",
+  "day": 5,
+  "description": "Three-slide proposal pitch with the Gantt chart."
+ },
+ {
+  "folder": "templates",
+  "file": "abstract_model.txt",
+  "day": 5,
+  "description": "The model abstract, as plain text for the word-count script."
+ }
+]

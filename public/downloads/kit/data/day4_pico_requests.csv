@@ -1,0 +1,17 @@
+member_state,population,nyha_classes,renal_restriction,comparator,outcome
+Country A,"HFpEF, LVEF >= 50%",II-III,none,Empagliflozin + GDMT,CV death
+Country A,"HFpEF, LVEF >= 50%",II-III,none,Empagliflozin + GDMT,HHF
+Country A,"HFpEF, LVEF >= 50%",II-III,none,Empagliflozin + GDMT,KCCQ-CSS
+Country A,"HFpEF, LVEF >= 50%",II-III,none,Empagliflozin + GDMT,Grade 3-4 adverse events
+Country B,"HFpEF, LVEF >= 50%",II-IV,none,Dapagliflozin + GDMT,All-cause mortality
+Country B,"HFpEF, LVEF >= 50%",II-IV,none,Dapagliflozin + GDMT,CV death
+Country B,"HFpEF, LVEF >= 50%",II-IV,none,Dapagliflozin + GDMT,HHF
+Country B,"HFpEF, LVEF >= 50%",II-IV,none,Dapagliflozin + GDMT,EQ-5D-5L
+Country B,"HFpEF, LVEF >= 50%",II-IV,none,Empagliflozin + GDMT,All-cause mortality
+Country B,"HFpEF, LVEF >= 50%",II-IV,none,Empagliflozin + GDMT,CV death
+Country B,"HFpEF, LVEF >= 50%",II-IV,none,Empagliflozin + GDMT,HHF
+Country B,"HFpEF, LVEF >= 50%",II-IV,none,Empagliflozin + GDMT,EQ-5D-5L
+Country C,"HFpEF, LVEF >= 50%",II-III,eGFR >= 30,GDMT alone,CV death
+Country C,"HFpEF, LVEF >= 50%",II-III,eGFR >= 30,GDMT alone,HHF
+Country C,"HFpEF, LVEF >= 50%",II-III,eGFR >= 30,GDMT alone,Renal composite
+Country C,"HFpEF, LVEF >= 50%",II-III,eGFR >= 30,GDMT alone,Discontinuations

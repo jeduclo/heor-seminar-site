@@ -1,0 +1,183 @@
+[
+ {
+  "file": "day1_slr_records.csv",
+  "day": 1,
+  "rows": 10,
+  "columns": [
+   "record_id",
+   "title",
+   "population",
+   "design",
+   "key_outcome",
+   "n",
+   "year",
+   "publication_type"
+  ],
+  "description": "The 10 records to screen: title, population, design, outcome, size and type."
+ },
+ {
+  "file": "day1_reviewer_decisions.csv",
+  "day": 1,
+  "rows": 20,
+  "columns": [
+   "record_id",
+   "reviewer",
+   "decision",
+   "exclusion_code"
+  ],
+  "description": "Two reviewers' independent include or exclude decisions, with two planted conflicts."
+ },
+ {
+  "file": "day2_apexhf_patients.csv",
+  "day": 2,
+  "rows": 1200,
+  "columns": [
+   "patient_id",
+   "arm",
+   "age",
+   "sex",
+   "region",
+   "nyha_class",
+   "lvef_pct",
+   "egfr",
+   "time_primary",
+   "event_primary",
+   "time_hhf",
+   "event_hhf",
+   "time_cv_death",
+   "event_cv_death",
+   "time_death_any",
+   "death_any",
+   "kccq_baseline",
+   "kccq_m12",
+   "kccq_change_m12",
+   "hypotension"
+  ],
+  "description": "One row per trial patient: arm, baseline characteristics, event times and flags, symptom scores and hypotension."
+ },
+ {
+  "file": "day2_published_results.csv",
+  "day": 2,
+  "rows": 11,
+  "columns": [
+   "trial",
+   "drug_vs_placebo",
+   "lvef_entry",
+   "n",
+   "population",
+   "endpoint",
+   "hr",
+   "ci_low",
+   "ci_high"
+  ],
+  "description": "Published hazard ratios for APEX-HF and the two comparator trials, including ejection-fraction subgroups."
+ },
+ {
+  "file": "day3_markov_inputs.csv",
+  "day": 3,
+  "rows": 15,
+  "columns": [
+   "parameter",
+   "value",
+   "unit",
+   "source"
+  ],
+  "description": "Every input of the teaching Markov model, with units and sources."
+ },
+ {
+  "file": "day3_bim_inputs.csv",
+  "day": 3,
+  "rows": 11,
+  "columns": [
+   "parameter",
+   "value",
+   "unit"
+  ],
+  "description": "Health-plan inputs for the 3-year budget model."
+ },
+ {
+  "file": "day3_psa_iterations.csv",
+  "day": 3,
+  "rows": 5000,
+  "columns": [
+   "iteration",
+   "cost_soc",
+   "qaly_soc",
+   "cost_cardiovex",
+   "qaly_cardiovex"
+  ],
+  "description": "5,000 simulated runs of the client's model: cost and quality-adjusted life years for each arm."
+ },
+ {
+  "file": "day4_pico_requests.csv",
+  "day": 4,
+  "rows": 16,
+  "columns": [
+   "member_state",
+   "population",
+   "nyha_classes",
+   "renal_restriction",
+   "comparator",
+   "outcome"
+  ],
+  "description": "Three Member States' assessment requests, one row per requested outcome."
+ },
+ {
+  "file": "day5_venue_calendar.csv",
+  "day": 5,
+  "rows": 6,
+  "columns": [
+   "venue",
+   "type",
+   "submission_deadline",
+   "event_date",
+   "main_audience"
+  ],
+  "description": "Synthetic congress and journal dates for 2027."
+ },
+ {
+  "file": "day6_role_rates.csv",
+  "day": 5,
+  "rows": 6,
+  "columns": [
+   "role",
+   "rate_usd_per_hour"
+  ],
+  "description": "Hourly rates by agency role."
+ },
+ {
+  "file": "day6_hours_plan.csv",
+  "day": 5,
+  "rows": 15,
+  "columns": [
+   "workstream",
+   "role",
+   "hours"
+  ],
+  "description": "Planned hours by workstream and role for the proposal."
+ },
+ {
+  "file": "day6_workplan.csv",
+  "day": 5,
+  "rows": 11,
+  "columns": [
+   "task",
+   "workstream",
+   "start_week",
+   "end_week",
+   "client_gate"
+  ],
+  "description": "The 24-week task plan with client review gates."
+ },
+ {
+  "file": "day6_ai_extraction.csv",
+  "day": 5,
+  "rows": 7,
+  "columns": [
+   "metric",
+   "ai_extracted_value",
+   "source_document"
+  ],
+  "description": "A summary table drafted by a language model, with three planted errors."
+ }
+]

@@ -1,0 +1,11 @@
+record_id,title,population,design,key_outcome,n,year,publication_type
+R01,APEX-HF primary efficacy of vexagliflozin,"Adults, HFpEF (LVEF >= 50%)",Phase 3 RCT,CV death / HHF,1200,2026,Full paper
+R02,Empagliflozin in HFpEF (EMPEROR-Sim),"Adults, HF with LVEF > 40%",Phase 3 RCT,CV death / HHF,5988,2024,Full paper
+R03,Vexagliflozin in reduced-EF heart failure,"Adults, HFrEF (LVEF <= 40%)",Phase 3 RCT,CV death / HHF,950,2025,Full paper
+R04,Real-world cost of HFpEF hospitalisations in the US,"Adults, HFpEF",Retrospective claims,Annual HHF cost,14200,2025,Full paper
+R05,APEX-HF interim congress abstract,"Adults, HFpEF (LVEF >= 50%)",Phase 3 RCT,CV death / HHF,1200,2025,Congress abstract
+R06,Case series of diuretic resistance in HFpEF,"Adults, HFpEF",Case series,Symptom relief,18,2023,Full paper
+R07,Dapagliflozin vs placebo in preserved EF (DAPA-Sim),"Adults, HF with LVEF > 40%",Phase 3 RCT,CV death / HHF,6263,2024,Full paper
+R08,Paediatric cardiomyopathy outcomes registry,Children < 18 years,Cohort,Survival,310,2022,Full paper
+R09,Cost-effectiveness of SGLT2 inhibitors in UK HFpEF,"Adults, HFpEF",Markov model,ICER / QALY,,2025,Full paper
+R10,Editorial: the future of HFpEF management,General HFpEF,Narrative editorial,None,,2026,Editorial

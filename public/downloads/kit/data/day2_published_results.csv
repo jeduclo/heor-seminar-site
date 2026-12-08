@@ -1,0 +1,12 @@
+trial,drug_vs_placebo,lvef_entry,n,population,endpoint,hr,ci_low,ci_high
+APEX-HF,vexagliflozin,LVEF >= 50%,1200,Overall,Primary composite,0.72,0.55,0.94
+APEX-HF,vexagliflozin,LVEF >= 50%,1200,Overall,First HHF,0.68,0.5,0.93
+APEX-HF,vexagliflozin,LVEF >= 50%,1200,Overall,CV death,0.86,0.51,1.44
+EMPEROR-Sim,empagliflozin,LVEF > 40%,5988,Overall,Primary composite,0.79,0.7,0.89
+EMPEROR-Sim,empagliflozin,LVEF > 40%,5988,Overall,First HHF,0.72,0.61,0.85
+EMPEROR-Sim,empagliflozin,LVEF > 40%,5988,Overall,CV death,0.92,0.77,1.1
+EMPEROR-Sim,empagliflozin,LVEF > 40%,5988,LVEF >= 50% subgroup,Primary composite,0.84,0.71,0.99
+DAPA-Sim,dapagliflozin,LVEF > 40%,6263,Overall,Primary composite,0.81,0.72,0.91
+DAPA-Sim,dapagliflozin,LVEF > 40%,6263,Overall,First HHF,0.77,0.67,0.89
+DAPA-Sim,dapagliflozin,LVEF > 40%,6263,Overall,CV death,0.89,0.75,1.06
+DAPA-Sim,dapagliflozin,LVEF > 40%,6263,LVEF >= 50% subgroup,Primary composite,0.83,0.7,0.98
